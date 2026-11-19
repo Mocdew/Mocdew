@@ -2,7 +2,7 @@
 
 # OLUMIDE
 
-### Data Scientist — Financial Risk · Time Series · Applied ML
+### Data Scientist - Financial Risk · Time Series · Applied ML
 
 ![Python](https://img.shields.io/badge/Python-000000?style=flat-square&logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-1a1a1a?style=flat-square&logo=pytorch&logoColor=white)
@@ -11,7 +11,7 @@
 
 <br>
 
-Building end-to-end machine learning systems — from raw data to deployed decision engines —
+Building end-to-end machine learning systems - from raw data to deployed decision engines -
 with a focus on **credit risk, financial time series, and applied forecasting**.
 
 </div>
@@ -148,9 +148,5 @@ Jupyter
 ![GitHub stats](https://github-readme-stats.vercel.app/api?username=Mocdew&show_icons=true&hide_border=true&title_color=000000&icon_color=333333&text_color=1a1a1a&bg_color=ffffff)
 
 <br>
-
-**Open to internship / entry-level data science roles**
-
-<sub>Every project here goes from raw data to a working, deployed result.</sub>
 
 </div>
