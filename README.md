@@ -15,7 +15,7 @@ I'm interested in:
 
 Currently:
 - 🔨 Building **[Sentinel](https://github.com/Mocdew/Sentinel)**, an AML compliance engine that explains every finding
-- ✍️ Writing about the naira on my **[blog](https://olumide-erinfolami.vercel.app/blog)**
+- ✍️ Writing about anything and everything on my **[blog](https://olumide-erinfolami.vercel.app/blog)**
 - ⚡ Going deeper on PyTorch & sequence models
 
 [![Email](https://img.shields.io/badge/Email-%23D14836.svg?style=for-the-badge&logo=gmail&logoColor=white)](mailto:anthonyerinfolami@gmail.com)
