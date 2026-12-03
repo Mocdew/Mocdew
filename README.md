@@ -28,7 +28,7 @@ Currently:
 | Project | What it does | Highlight |
 | :-- | :-- | :-- |
 | 🔁 **[Recoup](https://olumide-erinfolami.vercel.app/projects/recoup)** | Plans when to retry a failed payment and when to ask for a new card | **+31%** recovered revenue (simulation) |
-| 💳 **[Can I borrow.ai](https://github.com/Mocdew/Can-I-Borrow)** | Loan default scoring with reason codes and fairness checks | **ROC-AUC 0.76**, 93 tests |
+| 💳 **[Can I borrow.ai](https://github.com/Mocdew/Can-I-Borrow)** | Loan default scoring with reason codes and fairness checks | **ROC-AUC 0.89** on synthetic data, 106 tests |
 | 🧪 **[LendTrial](https://mocdew.github.io/LendTrial/)** | Test a loan-limit change before rolling it out | **Live** in the browser |
 | 📈 **[Naira volatility](https://github.com/Mocdew/Naira-to-Dollar-Volatility-Forecasting)** | 66 years of naira–dollar volatility with GARCH & Markov switching | Regimes explain the persistence |
 | 🏆 **[DSN Hackathon 2026](https://github.com/Mocdew/DSN)** | Sales forecasting where a simple ratio model beat tuned boosting | **27th** place |
